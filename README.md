@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Harshal7833/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Harshal7833/LeetCode/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/Harshal7833/LeetCode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Harshal7833/LeetCode/tree/master/0069-sqrtx) |
 | [0172-factorial-trailing-zeroes](https://github.com/Harshal7833/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/Harshal7833/LeetCode/tree/master/0202-happy-number) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Harshal7833/LeetCode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Harshal7833/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0066-plus-one](https://github.com/Harshal7833/LeetCode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Harshal7833/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Harshal7833/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Harshal7833/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
